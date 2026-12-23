@@ -1,8 +1,8 @@
 {
-  "build" : 7,
-  "file" : "El-Hagg-Island-7.zip",
-  "notes" : "بانل الاستهلاك بقى أرقامك بس: استهلكت كام والتجديد إمتى، لـClaude وChatGPT مع بعض.\nدخول Claude اتصلّح.\n\"يفتح مع تشغيل الماك\" اتصلّح.\nإذن الإشعارات هتدّيه مرة كمان بعد التحديث ده، وبعدها التحديثات مش هتطلبه تاني.",
-  "sha256" : "6251f2dc9a80e188856bd662ce01ae8e3e71ce6a6f67580e8f311881782ac514",
-  "signature" : "dXbcV2OohVNJtqh1ZlcmbNOGwSJnV8syi25b9TN7DicsJPMJao0bdAT2QwsTdbSDeTHbFZ1v38KcefyHiTWiCg==",
-  "version" : "3.2"
+  "build" : 8,
+  "file" : "El-Hagg-Island-8.zip",
+  "notes" : "كالندر الشهر في الصفحة الرئيسية، ولو وقفت على يوم يظهرلك تاريخه الهجري.\nسكرول بالماوس على شريط الأيقونات بينقلك بين البانلز.",
+  "sha256" : "41932e05c5526cde34a5dad2e9b9d31bdc163972e9cf005ca07f1cf00aaa50f9",
+  "signature" : "ZEeBu8EN/vWv4DHfAgU7gVkVlkHTNxvXrgrgI+G3YhMrgTNjo4I1Npa1aWvZYIOlCUZYSNKIExeamcul5q2gCA==",
+  "version" : "3.3"
 }
