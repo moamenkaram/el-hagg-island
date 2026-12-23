@@ -1,8 +1,8 @@
 {
-  "build" : 8,
-  "file" : "El-Hagg-Island-8.zip",
-  "notes" : "كالندر الشهر في الصفحة الرئيسية، ولو وقفت على يوم يظهرلك تاريخه الهجري.\nسكرول بالماوس على شريط الأيقونات بينقلك بين البانلز.",
-  "sha256" : "41932e05c5526cde34a5dad2e9b9d31bdc163972e9cf005ca07f1cf00aaa50f9",
-  "signature" : "ZEeBu8EN/vWv4DHfAgU7gVkVlkHTNxvXrgrgI+G3YhMrgTNjo4I1Npa1aWvZYIOlCUZYSNKIExeamcul5q2gCA==",
-  "version" : "3.3"
+  "build" : 10,
+  "file" : "El-Hagg-Island-10.zip",
+  "notes" : "صوت جديد خاص بالجزيرة، بتختاره من 3 أصوات في إعدادات التنبيهات.\nبانل للمزيكا اللي شغالة، وبانل لـGmail، وجنبه Google Calendar.\nأنغامي بقى في الجزيرة: الأغنية والغلاف وأزرار التشغيل. محتاج إذن Accessibility مرة واحدة.",
+  "sha256" : "54cb0df72678dde7c2d90448ff34d6e22e1cb8c195a333cf65fca2931bbd6976",
+  "signature" : "Hmq1TxkbXmg3zEuetOS5ZqvdTUN/xE87S8eg2F0g2YZiqaG7DhZ6f7blOhthfdDfBwOJ7Cuczyuk2R8zO5ZlAg==",
+  "version" : "3.5"
 }
