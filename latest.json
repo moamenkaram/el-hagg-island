@@ -1,8 +1,8 @@
 {
-  "build" : 6,
-  "file" : "El-Hagg-Island-6.zip",
-  "notes" : "إشعارات كل البرامج بقت تنزل من النوتش: واتساب وكروم وأي برنامج.\nبانل جديد فيه آخر الإشعارات، وتقدر تكتم أي برنامج.\nمقفولة لحد ما تشغّلها، وبتطلب إذن Accessibility.\nالتحديثات بقت توصلك أسرع.",
-  "sha256" : "ed40fd1736319c8e2b50fda34cad3df8bc5cf38801eed716af4c585887d20ed9",
-  "signature" : "FFv7TrjYln6YJXKBoaPSwrxbopqRYd8kDIInNtLxjGNNyD4efdyNiJclcTuPFOZgH4CPovx9kOJtm6zPIigvAw==",
-  "version" : "3.1"
+  "build" : 7,
+  "file" : "El-Hagg-Island-7.zip",
+  "notes" : "بانل الاستهلاك بقى أرقامك بس: استهلكت كام والتجديد إمتى، لـClaude وChatGPT مع بعض.\nدخول Claude اتصلّح.\n\"يفتح مع تشغيل الماك\" اتصلّح.\nإذن الإشعارات هتدّيه مرة كمان بعد التحديث ده، وبعدها التحديثات مش هتطلبه تاني.",
+  "sha256" : "6251f2dc9a80e188856bd662ce01ae8e3e71ce6a6f67580e8f311881782ac514",
+  "signature" : "dXbcV2OohVNJtqh1ZlcmbNOGwSJnV8syi25b9TN7DicsJPMJao0bdAT2QwsTdbSDeTHbFZ1v38KcefyHiTWiCg==",
+  "version" : "3.2"
 }
