@@ -1,8 +1,8 @@
 {
-  "build" : 10,
-  "file" : "El-Hagg-Island-10.zip",
-  "notes" : "صوت جديد خاص بالجزيرة، بتختاره من 3 أصوات في إعدادات التنبيهات.\nبانل للمزيكا اللي شغالة، وبانل لـGmail، وجنبه Google Calendar.\nأنغامي بقى في الجزيرة: الأغنية والغلاف وأزرار التشغيل. محتاج إذن Accessibility مرة واحدة.",
-  "sha256" : "54cb0df72678dde7c2d90448ff34d6e22e1cb8c195a333cf65fca2931bbd6976",
-  "signature" : "Hmq1TxkbXmg3zEuetOS5ZqvdTUN/xE87S8eg2F0g2YZiqaG7DhZ6f7blOhthfdDfBwOJ7Cuczyuk2R8zO5ZlAg==",
-  "version" : "3.5"
+  "build" : 12,
+  "file" : "El-Hagg-Island-12.zip",
+  "notes" : "أذكار الصباح والمساء بقى ليها بانل لوحدها جنب الرئيسية.\nالنوتش بيستنى ثانية قبل ما يقفل لما الماوس يبعد.\nمواعيدك من Google Calendar بتظهر في كالندر الرئيسية، واليوم اللي عليه موعد بيتعلّم لوحده. دوس على علامة الكالندر جنب اسم الشهر عشان توصّلها.",
+  "sha256" : "1622c051c6264eb4183849e0eb1b768a0d6989d439ac322a086460ea4fde3045",
+  "signature" : "M+bWOP0dSTfBbkzjsb1NWHl/WCK2jMYo5LyTe06G0Gjtii1wcf9j2GSml6wGkyG8CsLsEJiRhgU/MBscY5YkCA==",
+  "version" : "3.7"
 }
