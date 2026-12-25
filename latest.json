@@ -1,8 +1,8 @@
 {
-  "build" : 12,
-  "file" : "El-Hagg-Island-12.zip",
-  "notes" : "أذكار الصباح والمساء بقى ليها بانل لوحدها جنب الرئيسية.\nالنوتش بيستنى ثانية قبل ما يقفل لما الماوس يبعد.\nمواعيدك من Google Calendar بتظهر في كالندر الرئيسية، واليوم اللي عليه موعد بيتعلّم لوحده. دوس على علامة الكالندر جنب اسم الشهر عشان توصّلها.",
-  "sha256" : "1622c051c6264eb4183849e0eb1b768a0d6989d439ac322a086460ea4fde3045",
-  "signature" : "M+bWOP0dSTfBbkzjsb1NWHl/WCK2jMYo5LyTe06G0Gjtii1wcf9j2GSml6wGkyG8CsLsEJiRhgU/MBscY5YkCA==",
-  "version" : "3.7"
+  "build" : 16,
+  "file" : "El-Hagg-Island-16.zip",
+  "notes" : "أغاني Spotify وApple Music بقت بتظهر حتى قبل ما تدّي الإذن، ومعاها زرار يطلب الإذن على طول.\nكلمات الأغنية بقت بتظهر تحت النوتش، سطر ورا سطر، وفي خانة كبيرة في بانل المزيكا.\nالبحث عن كلمات الأغاني العربي بقى أوسع.\nالتحديث بقى يتسطّب حتى لو فاتح البرنامج من Downloads، وبينقله لفولدر Applications لوحده.\nالنوتش بقى يقفل بعد نص ثانية بدل ثانية لما الماوس يبعد.",
+  "sha256" : "bf2d7852a89a4eae97db25ed9d036964a4583d84762ee0dfad97ce3546b7de9e",
+  "signature" : "2ZhM9P1+RpctkZK4m4Txqiy423yQJT8xe50HVvEzQZkp9vVz7hPyexrwvqHBM0MZe3bJEbFmnx3kIUc+MvFRCg==",
+  "version" : "3.8"
 }
