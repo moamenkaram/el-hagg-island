@@ -3,7 +3,7 @@
 يومك كله في النوتش بتاع الماك.
 Your whole day, inside your Mac's notch.
 
-## [نزّل البرنامج | Download](https://github.com/moamenkaram/el-hagg-island/raw/main/El-Hagg-Island-16.zip)
+## [نزّل البرنامج | Download](https://github.com/moamenkaram/el-hagg-island/raw/main/El-Hagg-Island-19.zip)
 
 محتاج macOS 12 أو أحدث، Apple silicon أو Intel. | Needs macOS 12 or later, Apple silicon or Intel.
 
@@ -26,5 +26,7 @@ Your whole day, inside your Mac's notch.
 4. Scroll down, press Open Anyway, and confirm.
 
 On macOS 12: open System Preferences, then Security & Privacy, then General.
+
+اللغة: عربي أو English من الإعدادات، وبعدها عام. | Language: Arabic or English, in Settings, then General.
 
 التحديثات بتوصل من جوه البرنامج. | Updates arrive inside the app.
