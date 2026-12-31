@@ -3,7 +3,7 @@
 يومك كله في النوتش بتاع الماك.
 Your whole day, inside your Mac's notch.
 
-## [نزّل البرنامج | Download](https://github.com/moamenkaram/el-hagg-island/raw/main/El-Hagg-Island-19.zip)
+## [نزّل البرنامج | Download](https://github.com/moamenkaram/el-hagg-island/raw/main/El-Hagg-Island-21.zip)
 
 محتاج macOS 12 أو أحدث، Apple silicon أو Intel. | Needs macOS 12 or later, Apple silicon or Intel.
 

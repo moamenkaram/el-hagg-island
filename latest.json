@@ -1,8 +1,8 @@
 {
-  "build" : 19,
-  "file" : "El-Hagg-Island-19.zip",
-  "notes" : "البرنامج بقى أخف وأسرع، وبقى فيه نسخة إنجليزي (الإعدادات، عام، اللغة). الرئيسية بقت على مزاجك: دوس خصّص واختار الكروت ورتبها بالسحب. ومعاها لعبة الحاج بيجري، والأغنية بتظهر من أي برنامج: Spotify وChrome وSafari وغيرهم.\n\nLighter and faster, and now in English (Settings, General, Language). Make the home yours: click Customize, pick your cards and drag them into order. Plus the El Hagg running game, and songs show from any app: Spotify, Chrome, Safari and more.",
-  "sha256" : "bed2fa29d7e724251a00fbbfcf5806b3eefeadfc910e36dc5d2ddb6adc29c976",
-  "signature" : "KGl2MEszxKyqa4xPSF2al85tp26NOCG4Im8w/9plvEdZX5Q2zUUWSGIBhiIH3R4QsZp18PsWGU+WMlLttyNRCQ==",
-  "version" : "4.1"
+  "build" : 21,
+  "file" : "El-Hagg-Island-21.zip",
+  "notes" : "المزيكا بتقف لوحدها لما الأذان يأذن، وتقدر تقفل ده من الإعدادات في صفحة التنبيهات. كلمات الأغاني بقت مظبوطة أكتر مع الأغنية، وسطر الكلمات تحت النوتش بقى كلام بس من غير خلفية، وله زرار لوحده في الإعدادات. والبرنامج بقى أخف بكتير وهو مقفول، وبيانات التاسكات والعادات في أمان أكتر: لو الحفظ فشل بيقولك ويجرب تاني لوحده. التاسك تقدر تخلص 12 بالليل، والتاسكات اللي في نفس الدقيقة بتتقال مع بعض. لو فتحت البرنامج وهو شغال هيظهرلك، والإذاعة اللي مش شغالة مابقتش تفضل تحمّل.\n\nMusic now pauses by itself at prayer time; you can turn that off in Settings, under Alerts. Lyrics follow the song more closely, and the lyrics line under the notch is now just text with no background, with its own switch in Settings. The app is much lighter while closed, and your tasks and habits are safer: if saving fails, it tells you and tries again by itself. A task can end at midnight, and tasks at the same minute are announced together. Opening the app while it runs now shows it, and a radio station that is down no longer loads forever.",
+  "sha256" : "05cae1e641d32f2179d4463e9658dfb1a95215f1bd57d81f815afca0dfbabb94",
+  "signature" : "/X2PWw0TND+lI6ZkoA3DoWRmTqSREmHpuIPhpVbklADFKfS8xtHN9XaSjKNNohhUm/e8rvEyIwKNb89a0dTTAg==",
+  "version" : "4.1.1"
 }
