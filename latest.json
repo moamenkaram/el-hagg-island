@@ -1,8 +1,8 @@
 {
-  "build" : 21,
-  "file" : "El-Hagg-Island-21.zip",
-  "notes" : "المزيكا بتقف لوحدها لما الأذان يأذن، وتقدر تقفل ده من الإعدادات في صفحة التنبيهات. كلمات الأغاني بقت مظبوطة أكتر مع الأغنية، وسطر الكلمات تحت النوتش بقى كلام بس من غير خلفية، وله زرار لوحده في الإعدادات. والبرنامج بقى أخف بكتير وهو مقفول، وبيانات التاسكات والعادات في أمان أكتر: لو الحفظ فشل بيقولك ويجرب تاني لوحده. التاسك تقدر تخلص 12 بالليل، والتاسكات اللي في نفس الدقيقة بتتقال مع بعض. لو فتحت البرنامج وهو شغال هيظهرلك، والإذاعة اللي مش شغالة مابقتش تفضل تحمّل.\n\nMusic now pauses by itself at prayer time; you can turn that off in Settings, under Alerts. Lyrics follow the song more closely, and the lyrics line under the notch is now just text with no background, with its own switch in Settings. The app is much lighter while closed, and your tasks and habits are safer: if saving fails, it tells you and tries again by itself. A task can end at midnight, and tasks at the same minute are announced together. Opening the app while it runs now shows it, and a radio station that is down no longer loads forever.",
-  "sha256" : "05cae1e641d32f2179d4463e9658dfb1a95215f1bd57d81f815afca0dfbabb94",
-  "signature" : "/X2PWw0TND+lI6ZkoA3DoWRmTqSREmHpuIPhpVbklADFKfS8xtHN9XaSjKNNohhUm/e8rvEyIwKNb89a0dTTAg==",
-  "version" : "4.1.1"
+  "build" : 22,
+  "file" : "El-Hagg-Island-22.zip",
+  "notes" : "في بانل المزيكا دلوقتي تدوس على أي سطر من كلمات الأغنية فتروح لمكانه على طول، وتقدر تقلّب في الكلمات بإيدك، وتدوس على شريط الأغنية أو تسحبه. ده بيشتغل مع أي مشغل بيسمح بكده، ولو المشغل مابيسمحش السطور والشريط مش هيتداس عليهم. والأعمدة اللي جنب النوتش تقدر تمشي مع صوت الأغنية نفسها: شغّلها من الإعدادات، عام، \"الأعمدة تمشي مع صوت الأغنية\"، والماك هيسألك على الإذن مرة واحدة. الصوت بيتقاس بس، مابيتسجلش ومابيتبعتش، ومحتاج macOS 14.2 أو أحدث. وشلنا بانل كالندر جوجل عشان كان تقيل، والجيميل والمواعيد اللي في الرئيسية زي ما هم.\n\nIn the music panel you can now click any line of the lyrics to jump to it, scroll the lyrics by hand, and click or drag the song's bar. This works with every player that allows it; when a player does not, the lines and the bar cannot be clicked. The bars beside the notch can follow the real sound of the song: turn it on in Settings, General, \"Bars follow the real sound\", and your Mac asks for permission once. The sound is only measured, never recorded or sent, and it needs macOS 14.2 or later. The Google Calendar panel is gone because it was heavy; Gmail and the appointments on the home panel stay as they were.",
+  "sha256" : "6a88858e337400769f51c36650725e6d18c87bb7b70ea10a065dd94aa42b119c",
+  "signature" : "2C64GlomH+D/n1EojxW6faYmA2Iq2db0ZdgX7QQBLzbc/JcKf1Y4jrEaEb6Z5RhLWNgpeGC0r8ss9Wxh3+rCCg==",
+  "version" : "4.2"
 }
